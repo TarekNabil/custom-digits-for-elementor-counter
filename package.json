@@ -16,13 +16,13 @@
         "env:stop": "wp-env stop"
     },
     "devDependencies": {
-        "@ai-sdk/google": "^4.0.132",
-        "@ai-sdk/openai": "^4.0.129",
-        "@ai-sdk/openai-compatible": "^3.0.99",
+        "@ai-sdk/google": "^4.0.138",
+        "@ai-sdk/openai": "^4.0.133",
+        "@ai-sdk/openai-compatible": "^3.0.104",
         "@e2e-dev/web": "^0.17.2",
-        "@playwright/test": "^1.65.2",
+        "@playwright/test": "^1.66.0",
         "@wordpress/env": "^12.3.0",
-        "ai": "^7.1.0",
+        "ai": "^7.1.4",
         "e2e": "^0.26.1",
         "jest": "^30.5.2",
         "jest-environment-jsdom": "^30.5.2",
